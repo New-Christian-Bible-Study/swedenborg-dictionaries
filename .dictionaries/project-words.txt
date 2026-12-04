@@ -33,8 +33,10 @@ hideth
 Hodson
 ifdef
 ifndef
+instructiveness
 Judaizing
 judgements
+KJV
 Logopraxis
 loweralpha
 lowerroman
@@ -42,6 +44,7 @@ lukos
 mhr
 mis
 olist
+overflowings
 ownhood
 paraphrenia
 pratings
@@ -63,6 +66,7 @@ supersensuous
 tav
 theophanies
 toclevels
+Tyrians
 ultimating
 unchangeableness
 underived

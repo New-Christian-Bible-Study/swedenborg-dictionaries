@@ -119,6 +119,7 @@ dwelleth
 earneth
 eatest
 eateth
+edifieth
 elementaries
 encampeth
 endureth
@@ -331,6 +332,7 @@ savorest
 savourest
 sawest
 scattereth
+sealest
 searchest
 searcheth
 seduceth
